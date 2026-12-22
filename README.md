@@ -1,5 +1,7 @@
 # Scenic
 
+> **仓库说明**：本仓库是 [BerkeleyLearnVerify/Scenic](https://github.com/BerkeleyLearnVerify/Scenic) 的代码快照（`pyproject.toml` 版本 `2.1.0b4`），作为 [SafeCereBro](https://github.com/luoxinglan/SafeCereBro) 的 `Scenic/` 子模块，用于 Scenic 场景生成与仿真（对应 `safebench/scenario/config/scenic.yaml`）。除本说明外，源码保持上游快照原样；版权与许可见 [LICENSE](LICENSE)（BSD-3-Clause）。
+
 [![Documentation Status](https://readthedocs.org/projects/scenic-lang/badge/?version=latest)](https://scenic-lang.readthedocs.io/en/latest/?badge=latest)
 [![Tests Status](https://github.com/BerkeleyLearnVerify/Scenic/actions/workflows/run-tests.yml/badge.svg)](https://github.com/BerkeleyLearnVerify/Scenic/actions/workflows/run-tests.yml)
 [![License](https://img.shields.io/badge/License-BSD%203--Clause-blue.svg)](https://opensource.org/licenses/BSD-3-Clause)
